@@ -51,6 +51,12 @@ Multimodal agentic reasoning aims to enable AI systems to perceive, reason, and 
 
 [Agentic Reinforced Policy Optimization](https://arxiv.org/abs/2507.19849)
 
+[MiroTrain: An Efficient and Algorithm-First Framework for Post-Training Large Agentic Models](https://github.com/MiroMindAI/MiroTrain)
+
+[MiroFlow: A Consistent Agent Framework with Reproducible Performance](https://github.com/MiroMindAI/MiroFlow)
+
+[MiroRL: An MCP-first Reinforcement Learning Framework for Deep Research Agent](https://github.com/MiroMindAI/MiroRL)
+
 
 ## Related Surveys and Repos
 [Perception, Reason, Think, and Plan: A Survey on Large Multimodal Reasoning Models](https://github.com/HITsz-TMG/Awesome-Large-Multimodal-Reasoning-Models)
