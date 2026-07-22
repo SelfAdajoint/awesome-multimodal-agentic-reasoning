@@ -59,6 +59,8 @@ Multimodal agentic reasoning aims to enable AI systems to perceive, reason, and 
 
 
 ## Related Surveys and Repos
+
+[PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting](https://github.com/WhymustIhaveaname/PerspectiveGap)
 [Perception, Reason, Think, and Plan: A Survey on Large Multimodal Reasoning Models](https://github.com/HITsz-TMG/Awesome-Large-Multimodal-Reasoning-Models)
 
 [Thinking with Images for Multimodal Reasoning: Foundations, Methods, and Future Frontiers](https://github.com/zhaochen0110/Awesome_Think_With_Images)
